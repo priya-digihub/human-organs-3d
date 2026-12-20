@@ -1,0 +1,1 @@
+உங்கள் உரிமம் பெற்ற GLB மாதிரிகளை இந்த models கோப்புறையில் வைக்கவும். உதாரணம்: heart.glb, lungs.glb, liver.glb, brain.glb, kidneys.glb, stomach.glb, intestines.glb, pancreas.glb.
